@@ -225,37 +225,13 @@ This case will be the **same as Bidirectional OneToMany**
         @Column(name = "id", unique = true, nullable = false)
         private Long id;
 
-        @ManyToMany(mappedBy = "attsRight")
-        @JsonIgnore
-        private Set<Left> lefts = new HashSet<>();
-
         public Long getId() {
             return id;
         }
 
         public void setId(Long id) {
-        this.id = id;
-        }
-
-        public Set<Left> getLefts() {
-            return lefts;
-        }
-
-        public void setLefts(Set<Left> lefts) {
-            this.lefts = lefts;
-        }
-
-        public Right addLeft(Left left) {
-            this.lefts.add(left);
-            lefts.getAttsRight().add(this);
-            return this;
-        }
-
-        public Right removeLeft(Lefts left) {
-            this.lefts.remove(left);
-            lefts.getAttsRight().remove(this);
-            return this;
-        }  
+            this.id = id;
+        } 
 
     }
 
