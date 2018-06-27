@@ -17,6 +17,10 @@
 #### Data Model
 ![Unidirectional OneToOne Data Model](data-model/uni-one-to-one.png "Unidirectional OneToOne Data Model")
 
+*Foreign Keys*:   
+- From `lefts` table to `rights` table: `fk_lefts.att_right_id_rights.id`
+
+
 #### Java (POJO)
 
     @Entity
@@ -97,6 +101,9 @@ This case will be the **same as Bidirectional OneToMany**
 #### Data Model
 ![Unidirectional ManyToOne Data Model](data-model/uni-many-to-one.png "Unidirectional ManyToOne Data Model")
 
+*Foreign Keys*:   
+- From `lefts` table to `rights` table: `fk_lefts.att_right_id_rights.id`
+
 #### Java (POJO)
 
     @Entity
@@ -165,6 +172,10 @@ This case will be the **same as Bidirectional OneToMany**
 
 #### Data Model
 ![Unidirectional ManyToMany Data Model](data-model/uni-many-to-many.png "Unidirectional ManyToMany Data Model")
+
+*Foreign Keys*:   
+- From `lefts_atts_right` table to `lefts` table:  `fk_lefts_atts_right.left_id_lefts.id`
+- From `lefts_atts_right` table to `rights` table: `fk_lefts_atts_right.att_right_id.rights.id`
 
 #### Java (POJO)
 
@@ -252,6 +263,9 @@ This case will be the **same as Bidirectional OneToMany**
 #### Data Model
 ![Bidirectional OneToOne Data Model](data-model/uni-one-to-one.png "Bidirectional OneToOne Data Model")
 
+*Foreign Keys*:   
+- From `lefts` table to `rights` table: `fk_lefts.att_right_id_rights.id`
+
 #### Java (POJO)
 
     @Entity
@@ -331,6 +345,9 @@ This case will be the **same as Bidirectional OneToMany**
 
 #### Data Model
 ![Bidirectional OneToMany Data Model](data-model/bi-one-to-many.png "Bidirectional OneToMany Data Model")
+
+*Foreign Keys*:   
+- From `rights` table to `lefts` table: `fk_rights.att_left_id_lefts.id`
 
 #### Java (POJO)
 
@@ -425,6 +442,9 @@ This case will be the **same as Bidirectional OneToMany**
 #### Data Model
 ![Bidirectional ManyToOne Data Model](data-model/bi-many-to-one.png "Bidirectional ManyToOne Data Model")
 
+*Foreign Keys*:   
+- From `lefts` table to `rights` table: `fk_lefts.att_right_id_rights.id`
+
 #### Java (POJO)
 
     @Entity
@@ -504,6 +524,10 @@ This case will be the **same as Bidirectional OneToMany**
 
 #### Data Model
 ![Bidirectional ManyToMany Data Model](data-model/bi-many-to-many.png "Bidirectional ManyToMany Data Model")
+
+*Foreign Keys*:   
+- From `atts_left_atts_right` table to `lefts` table:  `fk_atts_left_atts_right.att_left_id_lefts.id`
+- From `atts_left_atts_right` table to `rights` table: `fk_atts_left_atts_right.att_right_id.rights.id`
 
 #### Java (POJO)
 
